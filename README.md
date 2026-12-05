@@ -1,5 +1,5 @@
-![grass](https://raw.githubusercontent.com/SeoNaRu/SeoNaRu/1f9de5737b0fc3fe0dfe6c85a8d59efbb62d6b91/assets/live-light.svg#gh-light-mode-only)
-![grass](https://raw.githubusercontent.com/SeoNaRu/SeoNaRu/1f9de5737b0fc3fe0dfe6c85a8d59efbb62d6b91/assets/live-dark.svg#gh-dark-mode-only)
+![grass](https://raw.githubusercontent.com/SeoNaRu/SeoNaRu/8ec4d6835b0f487ff9c203f24678ccf2af35155c/assets/live-light.svg#gh-light-mode-only)
+![grass](https://raw.githubusercontent.com/SeoNaRu/SeoNaRu/8ec4d6835b0f487ff9c203f24678ccf2af35155c/assets/live-dark.svg#gh-dark-mode-only)
 
 > Curiosity comes first.  
 > Everything else follows.
